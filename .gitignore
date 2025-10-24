@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*~
+.env
+test-*.md
+tmp/
